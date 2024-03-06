@@ -1,1 +1,1 @@
-[](https://github.com/HasanVision/adobeXD_clinic_app/blob/main/LICENSE)
+[License](https://github.com/HasanVision/adobeXD_clinic_app/blob/main/LICENSE)
